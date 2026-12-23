@@ -1,8 +1,12 @@
-/**
- * Intentional SonarQube demo fixture for Milestone 5 preparation.
- * The unused local below is harmless and exists only to produce a code-smell issue.
- */
 export function add(left, right) {
-  const intentionallyUnusedDemoValue = 0;
   return left + right;
+}
+
+/**
+ * Checks whether a numeric value is NaN.
+ * @param {number} value
+ * @returns {boolean}
+ */
+export function isValueNaN(value) {
+  return isNaN(value);
 }
