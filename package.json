@@ -6,7 +6,8 @@
   "scripts": {
     "test:omega-tool-call": "node omega-tool-call-smoke.mjs",
     "test:fix-coordinator": "node fix-coordinator-smoke.mjs",
-    "test:agent-collaboration": "node agent-collaboration-smoke.mjs"
+    "test:agent-collaboration": "node agent-collaboration-smoke.mjs",
+    "test:sonar-issues": "node sonar-issues-smoke.mjs"
   },
   "dependencies": {
     "@future-agi/omega-core": "^1.9.0",
