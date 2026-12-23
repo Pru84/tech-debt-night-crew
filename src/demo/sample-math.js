@@ -8,5 +8,5 @@ export function add(left, right) {
  * @returns {boolean}
  */
 export function isValueNaN(value) {
-  return isNaN(value);
+  return Number.isNaN(value);
 }
