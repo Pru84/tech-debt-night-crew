@@ -2,7 +2,8 @@ import { spawn } from "node:child_process";
 import { statSync } from "node:fs";
 import path from "node:path";
 
-const TIRION_COMMAND = "tirion.exe";
+const TIRION_COMMAND = "C:\\Users\\VISRUTHI\\AppData\\Local\\Programs\\tirion\\tirion.exe";
+const RESTRICTED_CHILD_PATH = "C:\\Windows\\System32;C:\\Windows";
 const DEFAULT_TIMEOUT_MS = 10 * 60 * 1_000;
 const MAX_TIMEOUT_MS = 15 * 60 * 1_000;
 const OUTPUT_LIMIT_BYTES = 1_000_000;
@@ -13,7 +14,6 @@ const OUTPUT_LIMIT_BYTES = 1_000_000;
 const VERIFIED_DENIED_TOOL_NAMES = null;
 
 const CHILD_ENV_KEYS = [
-  "PATH",
   "PATHEXT",
   "SYSTEMROOT",
   "WINDIR",
@@ -110,6 +110,7 @@ function buildChildEnvironment() {
       env[key] = process.env[key];
     }
   }
+  env.PATH = RESTRICTED_CHILD_PATH;
   return env;
 }
 
