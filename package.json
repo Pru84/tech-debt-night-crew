@@ -7,7 +7,9 @@
     "test:omega-tool-call": "node omega-tool-call-smoke.mjs",
     "test:fix-coordinator": "node fix-coordinator-smoke.mjs",
     "test:agent-collaboration": "node agent-collaboration-smoke.mjs",
-    "test:sonar-issues": "node sonar-issues-smoke.mjs"
+    "test:sonar-issues": "node sonar-issues-smoke.mjs",
+    "test:night-crew-runner": "node night-crew-runner.test.mjs",
+    "start:night-crew": "node night-crew-runner.mjs"
   },
   "dependencies": {
     "@future-agi/omega-core": "^1.9.0",
