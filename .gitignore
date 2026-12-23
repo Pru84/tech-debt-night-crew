@@ -1,0 +1,12 @@
+﻿node_modules/
+.agents/
+.tirion/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+dist/
+coverage/
+.sonar/
+.scannerwork/

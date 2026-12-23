@@ -1,0 +1,16 @@
+{
+  "name": "tech-debt-night-crew",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:omega-tool-call": "node omega-tool-call-smoke.mjs",
+    "test:fix-coordinator": "node fix-coordinator-smoke.mjs",
+    "test:agent-collaboration": "node agent-collaboration-smoke.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  }
+}
